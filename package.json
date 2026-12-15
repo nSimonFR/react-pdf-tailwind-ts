@@ -17,10 +17,10 @@
   "devDependencies": {
     "@types/node": "^20.10.6",
     "@types/react": "^18.2.46",
-    "@vitejs/plugin-react": "^4.2.1",
+    "@vitejs/plugin-react": "^4.7.0",
     "react-dom": "^18.2.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.3.3",
-    "vite": "^5.4.14"
+    "vite": "^8.4.3"
   }
 }
